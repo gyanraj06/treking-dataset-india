@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(for:*)",
+      "Bash(do echo \"File: $file\")",
+      "Bash(done)",
+      "Bash(do echo \"=== $trek ===\")",
+      "Bash(mkdir:*)",
+      "Bash(move:*)",
+      "Bash(pip install:*)",
+      "Bash(C:UsersASUSAppDataLocalMicrosoftWindowsAppspython.exe -m pip install pandas openpyxl beautifulsoup4)",
+      "Bash(\"C:\\Users\\ASUS\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe\" -m pip install pandas openpyxl beautifulsoup4)",
+      "Bash(py -m pip install:*)",
+      "Bash(py:*)"
+    ],
+    "deny": []
+  }
+}
